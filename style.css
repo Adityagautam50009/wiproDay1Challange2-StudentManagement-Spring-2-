@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  height: 100vh;
+}
+
+header {
+  background-color: #f4a460;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  height: 10%;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  height: 85%;
+}
+
+main h1 {
+  font-size: 2rem;
+  color: #d2691e;
+  margin-bottom: 12px;
+}
+
+main p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+button {
+  background-color: #f4a460;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  /* width: 20%; */
+}
+
+button:hover {
+  background-color: #d2691e;
+}
+
+
+.profile-card {
+  display: flex;
+  gap: 30px;
+  max-width: 650px;
+  margin: 0 auto;
+  background-color: #fde8c8;
+  border: 1px solid #f4a460;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: left;
+}
+
+.time-table{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  min-width: 60vw;
+  margin: 0 auto;
+  background-color: #fde8c8;
+  border: 1px solid #f4a460;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: left;
+}
+
+.student-image {
+  width: 140px;
+  height: 140px;
+  border: 2px solid #d2691e;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  flex-shrink: 0;
+  font-size: 2.5rem;
+}
+
+.student-image p {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 4px;
+}
+
+.student-info h2 {
+  color: #d2691e;
+  margin-bottom: 15px;
+}
+
+.student-info table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.student-info td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f4a46060;
+}
+
+.student-info td:first-child {
+  font-weight: bold;
+  color: #888;
+  width: 100px;
+}
+
+footer {
+  background-color: #f4a460;
+  text-align: center;
+  padding: 14px;
+  color: white;
+  font-size: 0.85rem;
+  height: 5%;
+}
